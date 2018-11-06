@@ -87,17 +87,11 @@ Se pensou em ser um desenvolvedor, temos os cursos de Devops e Dev, considero im
 Após fazer seus curso grátis e estudar um pouco sobre a área, tirar algumas Certificações ajuda alavancar sua carreira, A  It.Certs é uma empresa que oferece cursos intensivos grátis preparatórios para fazer as provas de Certificações. A melhor parte é que você pode testar seus conhecimentos, não precisa pagar para fazer a prova, se atingir a pontuação e quiser a certificação, pode pagar o valor da certificação.
 [It.Certs - Certificações](http://itcerts.com.br/)
 
-Tirei 4 certificações na It.Certs
-- Big Data Fundations
-- Big Data Analytcs
-- Data Governance Foundation
-- Data Science Essentials
-
 É isso pessoal, para essa carreira é preciso muito estudo, mas todo seu esforço será recompensado, pois é um campo novo e bem remunerado, carreira para o futuro! Você pode aplicar Big Data on premisse (local) ou in cloud (em nuvem). Escolha a atividade que mais te agrada e comece já a fazer parte do time de Cientista de Dados!
 
 Visite o link  [Mapa do Big Data 2018](https://cdn-images-1.medium.com/max/2000/1*z9Xa4YfjTFAdbc5mxnCs_Q.png) e veja como é ampla essa área e como temos centenas de ferramentas... divirta-se!
 
-Ainda estou em formação, mas espero ter ajudado!
+Ainda estou buscando obter esses conhecimentos, mas espero ter ajudado!
 
 Um Abraço
 
