@@ -1,4 +1,4 @@
-![Big Data](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiXwYuVo_XfAhX1FLkGHfiBBOIQjRx6BAgBEAU&url=http%3A%2F%2Fwww.sedan.com.br%2Fbig-data-aprenda-sua-importancia-e-se-surpreenda-com-os-resultados%2F&psig=AOvVaw0wiUOjereARfSKWVzRKTik&ust=1547830242926392)
+![Big Data](https://i0.wp.com/blog.admatic.com.br/wp-content/uploads/2016/06/como-usar-big-data-ao-seu-favor.png?zoom=1.25&resize=688%2C387)
 # Para iniciar na carreira de Big Data
 
 O que é Big Data? É o alto volume de dados, com grande variedade de formatos, captados com alta velocidade.
