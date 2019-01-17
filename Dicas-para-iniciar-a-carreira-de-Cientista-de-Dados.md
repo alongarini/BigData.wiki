@@ -1,4 +1,4 @@
-![Big Data](https://www.neoway.com.br/images/content/blog/como-usar-big-data-para-reduzir-custos-na-empresa.png)
+![Big Data](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiXwYuVo_XfAhX1FLkGHfiBBOIQjRx6BAgBEAU&url=http%3A%2F%2Fwww.sedan.com.br%2Fbig-data-aprenda-sua-importancia-e-se-surpreenda-com-os-resultados%2F&psig=AOvVaw0wiUOjereARfSKWVzRKTik&ust=1547830242926392)
 # Para iniciar na carreira de Big Data
 
 O que é Big Data? É o alto volume de dados, com grande variedade de formatos, captados com alta velocidade.
